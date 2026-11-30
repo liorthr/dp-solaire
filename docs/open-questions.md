@@ -38,3 +38,4 @@
 | Q34 | Dénomination / raison sociale (cerfa, rubrique 1.2) | Les deux champs reçoivent le nom de la société | Confirmer avec un service instructeur la différence attendue |
 | Q35 | Sections de câbles et calibres au-delà de 63 A | Courants admissibles indicatifs ; une seule liaison AC calculée | Faire valider la note de calcul fortes puissances par un électricien / bureau d'études |
 | Q36 | Pièces exactes de complétude au-delà de 36 kVA | Procédure Enedis-NMO-RES_030E citée (photovoltaique.info) ; texte Enedis non relu | Lire le chapitre 7 de Enedis-NMO-RES_030E |
+| Q37 | Porte d'entrée remplacée : performance minimale exigée (Ud) par la réglementation thermique « élément par élément » | Non publié dans le guide porte d'entrée : fiche du ministère (rt-re-batiment.developpement-durable.gouv.fr) inaccessible depuis l'environnement de travail | Lire l'arrêté du 3 mai 2007 modifié (Légifrance) puis compléter le guide |

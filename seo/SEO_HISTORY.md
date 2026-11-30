@@ -2,6 +2,18 @@
 
 Chaque session : date, actions, pages, tests, déploiement, mesures, hypothèses, prochaines actions. Le plus récent en haut.
 
+## Session 5 : 30/11/2026 (réseaux sociaux, porte d'entrée)
+**Contexte** : l'utilisateur signale une audience qui démarre sur Facebook et TikTok, et une chaîne YouTube à venir. Audience site 27-28/11 : 0 page vue (mesure vérifiée fonctionnelle par une visite test supprimée). Search Console : non disponible. Les URL des comptes sociaux n'ont pas été fournies ; une recherche web n'a trouvé aucune page publique Permizy.
+
+**Actions**
+- Nouveau guide « Porte d'entrée : alu ou PVC, couleur, autorisation » (idée issue des questions d'un groupe Facebook, sans reprendre de publication) : partie urbanisme sourcée service-public F36762 ; aucune valeur réglementaire d'isolation publiée (Q37 À_VÉRIFIER, fiche du ministère inaccessible). Ajouté à la grappe « Rénovation et façades », lié depuis le guide fenêtres. llms.txt : 23 guides.
+- Boutons de partage sur chaque guide (Facebook, WhatsApp, LinkedIn, email) : simples liens, aucun script ni traceur tiers ; clics mesurés (événement `share`, migration 0007).
+- Comptes sociaux : configuration `SOCIAL` étendue à Facebook, TikTok, YouTube, Instagram (sameAs, pied de page, « Suivez Permizy » sous les guides) ; rien n'est affiché tant que les URL ne sont pas renseignées.
+- Mesure : requête « visites par réseau social » (site d'origine ou `?utm_source=`) dans `seo/analytics-queries.sql` ; correction d'un libellé de clic de l'accueil qui était refusé par la base.
+
+**Tests** : tsc, eslint, 124 unitaires, 34 E2E. **Déploiement** : bloqué, connecteur Hostinger à reconnecter ; archive prête.
+**Prochaine session** : URL des comptes sociaux, déploiement, vidéo PAC (B16) pour YouTube/TikTok.
+
 ## Session 4 : 24/11/2026 (lead maison neuve, prix, articles, local, maillage)
 **Demande** : lead « maison neuve » revendable à un architecte, métadonnées « à partir de 49 € », nouveaux articles, SEO local, maillage interne + liens Facebook.
 

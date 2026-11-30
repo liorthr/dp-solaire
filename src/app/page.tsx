@@ -136,7 +136,7 @@ export default function Landing() {
                   </span>
                 </Link>
               ))}
-              <Link href="/verifier/?w=extension&intent=pc" prefetch={false} data-track="home-maison-neuve" data-testid="home-maison-neuve" className="flex min-h-44 flex-col justify-between rounded-3xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-lg">
+              <Link href="/verifier/?w=extension&intent=pc" prefetch={false} data-track="guide_cta:home-maison-neuve" data-testid="home-maison-neuve" className="flex min-h-44 flex-col justify-between rounded-3xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-lg">
                 <span className="self-start rounded-md bg-mint px-2 py-1 text-[11px] font-extrabold uppercase tracking-wider text-brand-600">Mise en relation</span>
                 <span>
                   <b className="block text-lg leading-tight">Maison neuve</b>

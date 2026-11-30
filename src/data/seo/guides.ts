@@ -303,7 +303,7 @@ export const GUIDES: Guide[] = [
       { q: "Quelle distance pour une nouvelle fenêtre près du voisin ?", a: "1,90 m en vue droite et 0,60 m en vue oblique, sauf accord écrit du voisin (service-public, F76)." },
     ],
     sources: [{ label: "Service-public : fenêtres, portes, volets (F36762)", url: SP("F36762") }, { label: "Service-public : vues sur le voisin (F76)", url: SP("F76") }],
-    related: ["declaration-prealable-travaux", "declaration-prealable-fenetre-de-toit", "declaration-prealable-isolation-exterieure", "delai-instruction-declaration-prealable"],
+    related: ["porte-entree-alu-pvc-couleur-declaration-prealable", "declaration-prealable-travaux", "declaration-prealable-fenetre-de-toit", "declaration-prealable-isolation-exterieure", "delai-instruction-declaration-prealable"],
     updated: "2026-11-19",
   },
   {
@@ -1096,6 +1096,72 @@ export const GUIDES: Guide[] = [
     related: ["declaration-prealable-travaux", "delai-instruction-declaration-prealable", "cerfa-16702-declaration-prealable", "permis-de-construire-maison"],
     updated: "2026-11-24",
   },
+  {
+    slug: "porte-entree-alu-pvc-couleur-declaration-prealable",
+    title: "Porte d'entrée : alu ou PVC, couleur, autorisation",
+    description: "Alu, PVC, bois, vitrée ou pleine, quelle couleur : bien choisir sa porte d'entrée et savoir quand une déclaration préalable est obligatoire. Dossier dès 49 €.",
+    h1: "Porte d'entrée : bien choisir le matériau et la couleur (et l'autorisation)",
+    lead: "Alu ou PVC, vitrée ou pleine, gris anthracite ou couleur bois : avant de commander une porte d'entrée, vérifiez deux choses. Ce que dit la fiche technique sur l'isolation, et ce que votre commune autorise en façade, car changer de matériau ou de couleur demande une déclaration préalable.",
+    works: "menuiserie",
+    price: { label: "Dossier de déclaration préalable", amount: 49 },
+    cta: { label: "Vérifier les règles de mon adresse", href: "/verifier/?w=menuiserie" },
+    sections: [
+      {
+        h2: "Faut-il une autorisation pour changer sa porte d'entrée ?",
+        table: {
+          head: ["Projet", "Formalité"],
+          rows: [
+            ["Remplacement à l'identique (même matériau, même couleur, même forme)", "Aucune autorisation d'urbanisme"],
+            ["Nouveau matériau, nouvelle couleur, nouvelle forme ou nouveau vitrage visible", "Déclaration préalable : les travaux modifient l'aspect extérieur"],
+            ["Maison en secteur protégé (abords d'un monument historique, site patrimonial remarquable)", "Déclaration préalable, avec avis de l'architecte des Bâtiments de France"],
+          ],
+        },
+        note: ["Source : service-public F36762 (vérifié le 10 novembre 2026). Le dossier comprend au minimum le plan de situation et le plan des façades modifiées, avec les photos et la notice utiles."],
+      },
+      {
+        h2: "La couleur : ce que votre commune peut imposer",
+        list: [
+          "Le plan local d'urbanisme (PLU) peut fixer des règles de matériaux, de couleurs et d'aspect, parfois avec un nuancier communal.",
+          "En lotissement, le cahier des charges ou le règlement du lotissement peut aussi les encadrer ; en copropriété, le règlement de copropriété.",
+          "En secteur protégé, l'architecte des Bâtiments de France donne son avis sur la teinte et le matériau.",
+          "Vérifiez ces documents avant de commander : une porte non conforme peut faire l'objet d'une opposition de la mairie.",
+        ],
+        note: ["Source : service-public F36762."],
+      },
+      {
+        h2: "Alu, PVC, bois ou mixte : comment comparer pour le froid",
+        p: [
+          "Le matériau seul ne dit pas si une porte isole bien : c'est la porte complète (ouvrant, dormant, vitrage, joints) qui compte, ainsi que la qualité de la pose. Pour comparer des modèles, demandez dans chaque devis le coefficient de transmission thermique de la porte, noté Ud et exprimé en W/m².K : plus il est bas, plus la porte limite les pertes de chaleur.",
+          "Comparez des portes de même dimension et de même configuration (pleine ou vitrée) : le vitrage et la taille changent la valeur.",
+        ],
+      },
+      {
+        h2: "Vitrée ou pleine ?",
+        list: [
+          "Une porte vitrée apporte de la lumière dans l'entrée ; comparez son coefficient Ud avec celui de la version pleine du même modèle.",
+          "Pour l'intimité, un verre dépoli ou imprimé masque la vue sans supprimer la lumière.",
+          "Pour la sécurité, demandez au fabricant le type de vitrage et le niveau de résistance à l'effraction annoncé.",
+          "Un vitrage nouveau ou agrandi modifie la façade : il entre dans la déclaration préalable si l'aspect change.",
+        ],
+      },
+      {
+        h2: "Aides et conseils gratuits",
+        p: ["Pour les aides à la rénovation énergétique (MaPrimeRénov', éco-PTZ, TVA à taux réduit) et leurs conditions, un conseiller France Rénov' vous renseigne gratuitement au 0 808 800 700 (service gratuit + coût d'un appel), d'après service-public F36762. Les conditions évoluent : vérifiez-les avant de signer un devis."],
+      },
+      DP_DELAIS,
+    ],
+    faq: [
+      { q: "Faut-il une déclaration préalable pour changer la couleur de sa porte d'entrée ?", a: "Oui : changer la couleur modifie l'aspect extérieur de la maison, ce qui demande une déclaration préalable. Un remplacement à l'identique n'en demande pas (service-public F36762)." },
+      { q: "Une porte en aluminium isole-t-elle moins bien qu'une porte en PVC ?", a: "Le matériau ne suffit pas à le dire : comparez le coefficient Ud de chaque porte complète, indiqué dans la fiche technique ou le devis. Plus il est bas, plus la porte isole." },
+      { q: "Puis-je choisir n'importe quelle couleur ?", a: "Non, pas toujours : le PLU, le règlement de lotissement ou l'architecte des Bâtiments de France en secteur protégé peuvent imposer des teintes. Vérifiez avant de commander." },
+    ],
+    sources: [
+      { label: "Service-public : changer une fenêtre, un volet ou une porte (F36762)", url: SP("F36762") },
+      { label: "Service-public : déclaration préalable (F17578)", url: SP("F17578") },
+    ],
+    related: ["declaration-prealable-fenetres-portes-volets", "travaux-abords-monument-historique-abf", "pieces-declaration-prealable-dp1-dp8", "declaration-prealable-isolation-exterieure"],
+    updated: "2026-11-30",
+  },
 ];
 
 export const guideBySlug = (slug: string) => GUIDES.find((g) => g.slug === slug);
@@ -1124,7 +1190,7 @@ export const CLUSTERS: GuideCluster[] = [
     id: "renovation",
     label: "Rénovation et façades",
     pillar: "declaration-prealable-pompe-a-chaleur",
-    slugs: ["declaration-prealable-pompe-a-chaleur", "declaration-prealable-isolation-exterieure", "declaration-prealable-fenetres-portes-volets", "declaration-prealable-fenetre-de-toit"],
+    slugs: ["declaration-prealable-pompe-a-chaleur", "declaration-prealable-isolation-exterieure", "declaration-prealable-fenetres-portes-volets", "porte-entree-alu-pvc-couleur-declaration-prealable", "declaration-prealable-fenetre-de-toit"],
   },
   {
     id: "construire",

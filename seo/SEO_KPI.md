@@ -12,6 +12,7 @@ Règle : uniquement des chiffres mesurés, avec date et source. « non disponibl
 |---|---|---|---|---|
 | 20/11/2026 | mesure en place (début de collecte) | — | — | Supabase `analytics_events`, requêtes `seo/analytics-queries.sql` |
 | 20 au 23/11/2026 | 0 (34 pages vues, accès direct sauf 1 tiktok.com) | 0 | 0 | Supabase `analytics_events` |
+| 24 au 30/11/2026 | 1 verdict (26/11, 12 pages vues ce jour ; 0 les 27 et 28/11) | 1 (probable test) | 0 | Supabase `analytics_events` |
 
 ## Lighthouse (mobile, site en ligne)
 | Date | Page | Perf. | Access. | Bonnes pratiques | SEO | LCP | TBT | CLS |

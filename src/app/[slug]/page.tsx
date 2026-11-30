@@ -10,6 +10,7 @@ import { SiteFooter, SiteHeader } from "@/components/seo/SiteChrome";
 import { WorksIcon } from "@/components/home/WorksIcon";
 import { GuideVideo } from "@/components/seo/GuideVideo";
 import { GuideQuickCheck } from "@/components/seo/GuideQuickCheck";
+import { ShareLinks } from "@/components/seo/ShareLinks";
 import { videoForGuide } from "@/data/seo/videos";
 import { CITIES } from "@/data/seo/local";
 
@@ -162,6 +163,8 @@ export default async function GuidePage({ params }: Props) {
             </ul>
             <p className="mt-3 text-xs text-muted">Ces informations générales ne remplacent pas le règlement d&apos;urbanisme de votre commune, que Permizy consulte pour votre adresse. La décision appartient à la mairie.</p>
           </section>
+
+          <ShareLinks path={`/${g.slug}/`} title={g.h1} />
 
           {siblings.length > 0 && (
             <nav className="mt-10 rounded-3xl bg-white p-5" aria-label={`Guides : ${cluster?.label}`} data-testid="cluster-nav">

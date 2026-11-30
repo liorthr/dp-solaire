@@ -12,8 +12,10 @@ export const OFFERS = [
 ];
 
 /** pages officielles de Permizy sur les réseaux sociaux : ne renseigner que des URL réelles fournies par l'éditeur */
-export const SOCIAL: { label: string; url: string }[] = [
+export const SOCIAL: { label: "Facebook" | "TikTok" | "YouTube" | "Instagram"; url: string }[] = [
   // { label: "Facebook", url: "https://www.facebook.com/…" },
+  // { label: "TikTok", url: "https://www.tiktok.com/@…" },
+  // { label: "YouTube", url: "https://www.youtube.com/@…" },
 ];
 
 export const organizationLd = {

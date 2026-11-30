@@ -22,3 +22,12 @@ test("guide générique : choix des travaux dans l'encart", async ({ page }) => 
   await page.getByTestId("guide-quick-go").click();
   await page.waitForURL(/\/verifier\/\?w=velux/);
 });
+
+test("guide porte d'entrée : thème, partage sans script tiers, CTA menuiserie", async ({ page }) => {
+  await page.goto("porte-entree-alu-pvc-couleur-declaration-prealable/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Porte d'entrée");
+  await expect(page.getByTestId("cluster-nav")).toContainText("Fenêtre de toit");
+  const share = page.getByTestId("share");
+  await expect(share.getByRole("link", { name: "Facebook" })).toHaveAttribute("href", /facebook\.com\/sharer\/sharer\.php\?u=https%3A%2F%2Fpermizy\.com%2Fporte-entree/);
+  await expect(page.getByTestId("guide-cta")).toHaveAttribute("href", /w=menuiserie/);
+});

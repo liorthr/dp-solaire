@@ -19,7 +19,9 @@ Score = (Impact SEO + Impact conversion + Confiance) − (Effort + Risque) ; cha
 | B14 | Créer une boîte email contact@permizy.com (gratuite chez Hostinger si incluse à l'offre) et l'afficher | 2 | 3 | 5 | 1 | 1 | 8 | à faire avec l'utilisateur |
 | B15 | Déclinaisons réseaux sociaux de la vidéo DP1-DP8 (vertical.mp4 prêt pour Shorts / Reels / TikTok) | 2 | 2 | 3 | 1 | 1 | 5 | fichiers prêts, publication manuelle |
 | B16 | Vidéo « Pompe à chaleur / climatisation : faut-il une autorisation ? » (avant l'été) | 3 | 3 | 4 | 2 | 1 | 7 | à faire |
-| B17 | Ajouter l'URL de la page Facebook (SOCIAL + sameAs + pied de page) | 1 | 1 | 3 | 1 | 1 | 3 | bloqué : URL à fournir |
+| B17 | Ajouter les URL Facebook, TikTok, YouTube (SOCIAL + sameAs + pied de page + guides) | 2 | 2 | 4 | 1 | 1 | 6 | prêt dans le code ; bloqué : URL à fournir |
+| B19 | Un guide par question récurrente des groupes Facebook (sans reprendre les publications), sources officielles | 4 | 3 | 3 | 2 | 1 | 7 | 1er : porte d'entrée ✅ 30/11 ; questions à fournir |
+| B20 | Liens de bio avec ?utm_source=facebook / tiktok / youtube pour mesurer chaque réseau | 1 | 2 | 2 | 1 | 1 | 3 | à faire par l'utilisateur |
 | B18 | Vente des leads maison neuve : choisir le ou les architectes partenaires, contrat (rémunération, RGPD), procédure de transmission | 1 | 5 | 4 | 2 | 2 | 6 | à faire avec l'utilisateur |
 | B13 | Fichier `llms.txt` (description factuelle du service pour les assistants IA) | 2 | 1 | 2 | 1 | 1 | 3 | ✅ 23/11 (en ligne 24/11) |
 

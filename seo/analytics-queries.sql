@@ -29,3 +29,17 @@ select created_at, full_name, email, phone, postcode, city, surface_m2, land, ti
 from public.leads order by created_at desc;
 -- Après transmission au partenaire : update public.leads set status = 'transmis' where id = <id>;
 -- Purge à 12 mois : delete from public.leads where created_at < now() - interval '12 months';
+
+-- Visites venues des réseaux sociaux (site d'origine ou lien ?utm_source=facebook|tiktok|youtube), par jour
+select (at at time zone 'Europe/Paris')::date jour,
+  case when coalesce(source,'') ilike '%facebook%' or ref ~ '(^|\.)(facebook\.com|fb\.me|fb\.com)$' then 'Facebook'
+       when coalesce(source,'') ilike '%tiktok%' or ref ~ '(^|\.)tiktok\.com$' then 'TikTok'
+       when coalesce(source,'') ilike '%youtube%' or ref ~ '(^|\.)(youtube\.com|youtu\.be)$' then 'YouTube'
+       when ref ~ '(^|\.)(google|bing|qwant|duckduckgo|ecosia)\.' then 'Moteur de recherche'
+       when ref is null and source is null then 'Accès direct'
+       else 'Autre' end canal,
+  count(*) pages_vues
+from public.analytics_events where event = 'pageview'
+group by 1, 2 order by 1 desc, 3 desc;
+-- Partages depuis les guides
+select label reseau, count(*) from public.analytics_events where event = 'share' group by 1 order by 2 desc;
