@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-24",
+  "fetchedAt": "2026-12-03",
   "cities": [
     {
       "slug": "paris",
@@ -74,9 +74,9 @@
         "partition": "DU_200046977",
         "type": "PLUi",
         "title": "PLUI GRAND LYON LA METROPOLE",
-        "id": "d5cbf3109419689d1261ee3a03183224",
-        "publication": "2026-11-19",
-        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/d5cbf3109419689d1261ee3a03183224"
+        "id": "8b7ba0722fd0638f2682454d8049bdd5",
+        "publication": "2026-11-27",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/8b7ba0722fd0638f2682454d8049bdd5"
       }
     },
     {
@@ -258,6 +258,260 @@
         "id": "a8af4fdf6122bab3268eab8e154e3161",
         "publication": "2026-11-05",
         "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/a8af4fdf6122bab3268eab8e154e3161"
+      }
+    },
+    {
+      "slug": "rennes",
+      "name": "Rennes",
+      "insee": "35238",
+      "mairie": {
+        "name": "Mairie - Rennes",
+        "id": "0c1addd7-83f0-4307-be56-fbecca60b81c",
+        "address": "4 avenue Henri Fréville, 35000 Rennes",
+        "lat": 48.093066,
+        "lon": -1.67494,
+        "phone": "02 23 62 10 10",
+        "website": "https://metropole.rennes.fr",
+        "source": "https://lannuaire.service-public.gouv.fr/bretagne/ille-et-vilaine/0c1addd7-83f0-4307-be56-fbecca60b81c"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [
+          "PSMV_35238"
+        ],
+        "partition": "DU_243500139",
+        "type": "PLUi",
+        "title": "PLUI RENNES METROPOLE",
+        "id": "c4ac400c874359294b31afad7f311f28",
+        "publication": "2026-09-24",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/c4ac400c874359294b31afad7f311f28"
+      }
+    },
+    {
+      "slug": "reims",
+      "name": "Reims",
+      "insee": "51454",
+      "mairie": {
+        "name": "Mairie - Reims",
+        "id": "d4379967-4f2b-4f03-a111-a6deb19cdb13",
+        "address": "9 place de l'Hôtel-de-Ville, 51100 Reims",
+        "lat": 49.257517,
+        "lon": 4.031847,
+        "phone": "03 26 77 78 79",
+        "website": "https://www.reims.fr/",
+        "source": "https://lannuaire.service-public.gouv.fr/grand-est/marne/d4379967-4f2b-4f03-a111-a6deb19cdb13"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_51454",
+        "type": "PLU",
+        "title": "REIMS",
+        "id": "8fc9b619669be836bd830541f048579e",
+        "publication": "2025-11-03",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/8fc9b619669be836bd830541f048579e"
+      }
+    },
+    {
+      "slug": "toulon",
+      "name": "Toulon",
+      "insee": "83137",
+      "mairie": {
+        "name": "Mairie - Toulon",
+        "id": "64b14e6b-d7ff-4cda-876b-bcebef5837e1",
+        "address": "Avenue de la République, 83000 Toulon",
+        "lat": 43.1196945,
+        "lon": 5.9327554,
+        "phone": "04 94 36 30 00",
+        "website": "https://www.toulon.fr/",
+        "source": "https://lannuaire.service-public.gouv.fr/provence-alpes-cote-d-azur/var/64b14e6b-d7ff-4cda-876b-bcebef5837e1"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_83137",
+        "type": "PLU",
+        "title": "TOULON",
+        "id": "830c5a9828727cdaa2630cdff21c2bc1",
+        "publication": "2026-11-25",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/830c5a9828727cdaa2630cdff21c2bc1"
+      }
+    },
+    {
+      "slug": "saint-etienne",
+      "name": "Saint-Étienne",
+      "insee": "42218",
+      "mairie": {
+        "name": "Mairie - Saint-Étienne",
+        "id": "e67cd025-303b-439c-89e0-3e66f19d8bb8",
+        "address": "Place de l'Hôtel-de-Ville, 42000 Saint-Étienne",
+        "lat": 45.4395866394,
+        "lon": 4.38747501373,
+        "phone": "04 77 48 77 48",
+        "website": "https://www.saint-etienne.fr/",
+        "source": "https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/loire/e67cd025-303b-439c-89e0-3e66f19d8bb8"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_42218",
+        "type": "PLU",
+        "title": "SAINT-ETIENNE",
+        "id": "da5cb8265e85bd8e6a9f5dfc36ec6939",
+        "publication": "2026-05-06",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/da5cb8265e85bd8e6a9f5dfc36ec6939"
+      }
+    },
+    {
+      "slug": "le-havre",
+      "name": "Le Havre",
+      "insee": "76351",
+      "mairie": {
+        "name": "Mairie - Le Havre",
+        "id": "8b2d04d4-c06f-4812-8cf6-230211253242",
+        "address": "1517 place de l'Hôtel-de-Ville, 76000 Le Havre",
+        "lat": 49.49409,
+        "lon": 0.107928,
+        "phone": "02 35 19 45 45",
+        "website": "https://www.lehavre.fr/",
+        "source": "https://lannuaire.service-public.gouv.fr/normandie/seine-maritime/8b2d04d4-c06f-4812-8cf6-230211253242"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_200084952",
+        "type": "PLUi",
+        "title": "PLUI LE HAVRE SEINE METROPOLE",
+        "id": "1072ee011271b16483bb57500df16d05",
+        "publication": "2026-04-01",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/1072ee011271b16483bb57500df16d05"
+      }
+    },
+    {
+      "slug": "grenoble",
+      "name": "Grenoble",
+      "insee": "38185",
+      "mairie": {
+        "name": "Mairie - Grenoble",
+        "id": "f4a6cd55-a127-4501-8f71-48f90b2aaf8f",
+        "address": "11 boulevard Jean-Pain, 38000 Grenoble",
+        "lat": 45.18663,
+        "lon": 5.73631,
+        "phone": "04 76 76 36 36",
+        "website": "https://www.grenoble.fr/",
+        "source": "https://lannuaire.service-public.gouv.fr/auvergne-rhone-alpes/isere/f4a6cd55-a127-4501-8f71-48f90b2aaf8f"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_200040715",
+        "type": "PLUi",
+        "title": "PLUI GRENOBLE ALPES METROPOLE",
+        "id": "1ec64ec9c97708447e9c68179b3ab20a",
+        "publication": "2026-10-12",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/1ec64ec9c97708447e9c68179b3ab20a"
+      }
+    },
+    {
+      "slug": "dijon",
+      "name": "Dijon",
+      "insee": "21231",
+      "mairie": {
+        "name": "Mairie - Dijon",
+        "id": "c33e7911-286d-4bcc-97de-62aca323d637",
+        "address": "Place de la Libération, 21000 Dijon",
+        "lat": 47.321028,
+        "lon": 5.041266,
+        "phone": "03 80 74 51 51",
+        "website": "https://www.dijon.fr",
+        "source": "https://lannuaire.service-public.gouv.fr/bourgogne-franche-comte/cote-d-or/c33e7911-286d-4bcc-97de-62aca323d637"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_242100410",
+        "type": "PLUi",
+        "title": "PLUI DIJON METROPOLE",
+        "id": "bc73818b89789cdf05643e4379e10da4",
+        "publication": "2026-06-25",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/bc73818b89789cdf05643e4379e10da4"
+      }
+    },
+    {
+      "slug": "angers",
+      "name": "Angers",
+      "insee": "49007",
+      "mairie": {
+        "name": "Mairie - Angers",
+        "id": "1a83af8c-ddf9-47da-bab0-36f3a462dd5b",
+        "address": "Boulevard de la Résistance-et-de-la-Déportation, 49100 Angers",
+        "lat": 47.4710922241,
+        "lon": -0.547307014465,
+        "phone": "02 41 05 40 00",
+        "website": "https://www.angers.fr/",
+        "source": "https://lannuaire.service-public.gouv.fr/pays-de-la-loire/maine-et-loire/1a83af8c-ddf9-47da-bab0-36f3a462dd5b"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_244900015",
+        "type": "PLUi",
+        "title": "PLUI ANGERS LOIRE METROPOLE",
+        "id": "7640aa29d4f032e8b31b96b910e96c91",
+        "publication": "2026-02-10",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/7640aa29d4f032e8b31b96b910e96c91"
+      }
+    },
+    {
+      "slug": "nimes",
+      "name": "Nîmes",
+      "insee": "30189",
+      "mairie": {
+        "name": "Mairie - Nîmes",
+        "id": "9e19d0ec-c53c-4756-848a-1a041fbc3b5b",
+        "address": "1 place de l'Hôtel-de-Ville, 30000 Nîmes",
+        "lat": 43.8364829,
+        "lon": 4.3603081,
+        "phone": "04 66 76 70 01",
+        "website": "https://www.nimes.fr/",
+        "source": "https://lannuaire.service-public.gouv.fr/occitanie/gard/9e19d0ec-c53c-4756-848a-1a041fbc3b5b"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [],
+        "partition": "DU_30189",
+        "type": "PLU",
+        "title": "NIMES",
+        "id": "53529d7aa0a0520e2551f2ce1f6dc29e",
+        "publication": "2025-05-19",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/53529d7aa0a0520e2551f2ce1f6dc29e"
+      }
+    },
+    {
+      "slug": "aix-en-provence",
+      "name": "Aix-en-Provence",
+      "insee": "13001",
+      "mairie": {
+        "name": "Mairie - Aix-en-Provence",
+        "id": "915fb5a9-5a5f-468e-ad05-fdda780860ce",
+        "address": "Place de l'Hôtel-de-Ville, 13000 Aix-en-Provence",
+        "lat": 43.529938,
+        "lon": 5.447652,
+        "phone": "04 42 91 90 00",
+        "website": "https://www.aixenprovence.fr",
+        "source": "https://lannuaire.service-public.gouv.fr/provence-alpes-cote-d-azur/bouches-du-rhone/915fb5a9-5a5f-468e-ad05-fdda780860ce"
+      },
+      "plu": {
+        "rnu": false,
+        "psmv": [
+          "PSMV_13001"
+        ],
+        "partition": "DU_200054807_B",
+        "type": "PLUi",
+        "title": "PLUI AIX-MARSEILLE-PROVENCE",
+        "id": "e8f6b5b1a8c6ca2e5caec8cd5334d2f3",
+        "publication": "2026-08-26",
+        "url": "https://www.geoportail-urbanisme.gouv.fr/document/by-id/e8f6b5b1a8c6ca2e5caec8cd5334d2f3"
       }
     }
   ]

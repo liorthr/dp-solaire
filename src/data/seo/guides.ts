@@ -377,7 +377,7 @@ export const GUIDES: Guide[] = [
       { q: "Combien coûte le dossier ?", a: "49 € TTC pour une déclaration préalable, 149 € TTC pour un permis de construire, payés une fois au téléchargement." },
     ],
     sources: [{ label: "Service-public : agrandissement (F36777)", url: SP("F36777") }, { label: "Service-public : garage (F36961)", url: SP("F36961") }, { label: "Service-public : véranda (F36768)", url: SP("F36768") }, { label: "Service-public : permis de construire (F1986)", url: SP("F1986") }],
-    related: ["permis-de-construire-maison", "delai-instruction-declaration-prealable", "travaux-abords-monument-historique-abf", "tarifs"],
+    related: ["permis-de-construire-maison", "delai-instruction-declaration-prealable", "travaux-abords-monument-historique-abf", "tarifs", "taxe-amenagement-calcul"],
     updated: "2026-11-19",
   },
   {
@@ -497,7 +497,7 @@ export const GUIDES: Guide[] = [
       { q: "Combien de temps dure une déclaration préalable ?", a: "Elle est périmée si les travaux ne commencent pas dans les 3 ans, ou s'ils sont interrompus plus d'un an. Elle peut être prorogée deux fois un an." },
     ],
     sources: [{ label: "Service-public : déclaration préalable (F17578)", url: SP("F17578") }, { label: "Notice officielle du cerfa 16702 (n° 51434)", url: NOTICE }, { label: "Service-public : permis de construire (F1986)", url: SP("F1986") }],
-    related: ["declaration-prealable-travaux", "refus-declaration-prealable", "declaration-prealable-panneaux-solaires", "cerfa-16702-declaration-prealable", "travaux-abords-monument-historique-abf", "permis-de-construire-maison"],
+    related: ["declaration-prealable-travaux", "refus-declaration-prealable", "declaration-prealable-panneaux-solaires", "cerfa-16702-declaration-prealable", "travaux-abords-monument-historique-abf", "permis-de-construire-maison", "panneau-affichage-permis-declaration-prealable"],
     updated: "2026-11-19",
   },
   {
@@ -731,7 +731,7 @@ export const GUIDES: Guide[] = [
       { q: "Combien coûte le dossier avec Permizy ?", a: "149 € TTC pour un permis de construire, payés une fois au téléchargement du dossier complet." },
     ],
     sources: [{ label: "Service-public : permis de construire (F1986)", url: SP("F1986") }, { label: "Service-public : agrandissement (F36777)", url: SP("F36777") }, { label: "Notice officielle du cerfa 16702 (n° 51434)", url: NOTICE }],
-    related: ["cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux", "panneaux-solaires-agricoles-hangar", "tarifs"],
+    related: ["cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux", "panneaux-solaires-agricoles-hangar", "tarifs", "taxe-amenagement-calcul"],
     updated: "2026-11-23",
   },
   {
@@ -785,7 +785,7 @@ export const GUIDES: Guide[] = [
       { q: "Peut-on redéposer après un refus ?", a: "Oui : vous pouvez modifier le projet en tenant compte des motifs de l'arrêté et déposer une nouvelle déclaration préalable." },
     ],
     sources: [{ label: "Service-public : déclaration préalable, décision et recours (F17578)", url: SP("F17578") }],
-    related: ["declaration-prealable-travaux", "delai-instruction-declaration-prealable", "travaux-abords-monument-historique-abf", "pieces-declaration-prealable-dp1-dp8"],
+    related: ["declaration-prealable-travaux", "delai-instruction-declaration-prealable", "travaux-abords-monument-historique-abf", "pieces-declaration-prealable-dp1-dp8", "panneau-affichage-permis-declaration-prealable"],
     updated: "2026-11-23",
   },
   {
@@ -901,7 +901,7 @@ export const GUIDES: Guide[] = [
       { label: "Service-public : installation ou construction d'une piscine privative (F31404)", url: SP("F31404") },
       { label: "Service-public : taxe d'aménagement (F23263)", url: SP("F23263") },
     ],
-    related: ["declaration-prealable-travaux", "abri-de-jardin-declaration-prealable", "travaux-abords-monument-historique-abf", "delai-instruction-declaration-prealable"],
+    related: ["declaration-prealable-travaux", "abri-de-jardin-declaration-prealable", "travaux-abords-monument-historique-abf", "delai-instruction-declaration-prealable", "taxe-amenagement-calcul"],
     updated: "2026-11-24",
   },
   {
@@ -947,7 +947,7 @@ export const GUIDES: Guide[] = [
       { label: "Service-public : autorisation pour un abri de jardin (F662)", url: SP("F662") },
       { label: "Service-public : surface de plancher et emprise au sol (F2868)", url: SP("F2868") },
     ],
-    related: ["pergola-carport-declaration-prealable", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux", "declaration-prealable-piscine"],
+    related: ["pergola-carport-declaration-prealable", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux", "declaration-prealable-piscine", "taxe-amenagement-calcul"],
     updated: "2026-11-24",
   },
   {
@@ -996,7 +996,7 @@ export const GUIDES: Guide[] = [
       { label: "Service-public : pergola, carport ou abri à bois (F36773)", url: SP("F36773") },
       { label: "Service-public : agrandissement extérieur (F36777)", url: SP("F36777") },
     ],
-    related: ["abri-de-jardin-declaration-prealable", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux"],
+    related: ["abri-de-jardin-declaration-prealable", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux", "taxe-amenagement-calcul"],
     updated: "2026-11-24",
   },
   {
@@ -1093,7 +1093,7 @@ export const GUIDES: Guide[] = [
       { label: "Service-public : DAACT (F1997)", url: SP("F1997") },
       { label: "Service-public : durée de validité d'une autorisation (F2082)", url: SP("F2082") },
     ],
-    related: ["declaration-prealable-travaux", "delai-instruction-declaration-prealable", "cerfa-16702-declaration-prealable", "permis-de-construire-maison"],
+    related: ["declaration-prealable-travaux", "delai-instruction-declaration-prealable", "cerfa-16702-declaration-prealable", "permis-de-construire-maison", "panneau-affichage-permis-declaration-prealable"],
     updated: "2026-11-24",
   },
   {
@@ -1162,6 +1162,145 @@ export const GUIDES: Guide[] = [
     related: ["declaration-prealable-fenetres-portes-volets", "travaux-abords-monument-historique-abf", "pieces-declaration-prealable-dp1-dp8", "declaration-prealable-isolation-exterieure"],
     updated: "2026-11-30",
   },
+  {
+    slug: "panneau-affichage-permis-declaration-prealable",
+    title: "Panneau d'affichage du permis ou de la DP : règles",
+    description: "Panneau d'au moins 80 cm, mentions obligatoires, affichage dès la notification et pendant tout le chantier, recours des voisins : ce que dit service-public.",
+    h1: "Panneau d'affichage : afficher son permis ou sa déclaration préalable",
+    lead: "Dès que votre permis de construire ou votre déclaration préalable est accordé, même tacitement, vous devez l'afficher sur le terrain. Ce panneau fait courir le délai de recours des voisins : bien l'installer, c'est sécuriser votre projet.",
+    works: "extension",
+    cta: { label: "Préparer ma déclaration préalable", href: "/verifier/" },
+    sections: [
+      {
+        h2: "Quand et combien de temps afficher ?",
+        list: [
+          "Dès la notification de l'arrêté ou de la décision de non-opposition, y compris pour une autorisation tacite.",
+          "Sans interruption et pendant toute la durée des travaux.",
+          "Pour des travaux courts : au moins 2 mois sans interruption, même si le chantier dure moins longtemps.",
+        ],
+        note: ["Source : service-public F1988 (vérifié le 25 février 2026) ; code de l'urbanisme, article R*424-15."],
+      },
+      {
+        h2: "Le panneau : taille et emplacement",
+        list: [
+          "Panneau rectangulaire d'au moins 80 centimètres de longueur et de largeur.",
+          "Installé sur le terrain, sur la façade ou sur la clôture.",
+          "Contenu bien lisible depuis la voie publique ou les espaces ouverts au public.",
+        ],
+      },
+      {
+        h2: "Les mentions obligatoires",
+        list: [
+          "Le nom du bénéficiaire (ou la raison ou dénomination sociale d'une société).",
+          "Le nom de l'architecte auteur du projet, s'il y en a un.",
+          "La date de délivrance et le numéro de l'autorisation.",
+          "La nature du projet et la superficie du terrain.",
+          "L'adresse de la mairie où le dossier peut être consulté.",
+          "La surface de plancher autorisée et la hauteur des constructions par rapport au terrain naturel, en mètres (sauf autorisation tacite).",
+          "La mention « Droit de recours » : délai de recours contentieux de deux mois à compter du premier jour d'une période continue de deux mois d'affichage (article R. 600-2 du code de l'urbanisme), et obligation de notifier tout recours au bénéficiaire et à l'auteur de la décision dans les quinze jours francs (article R. 600-1).",
+        ],
+        note: ["Liste pour une construction nouvelle ou une modification ; des mentions différentes s'appliquent à un lotissement, un camping ou une démolition (service-public F1988, articles A424-15 à A424-19)."],
+      },
+      {
+        h2: "Pourquoi c'est important : le délai de recours des voisins",
+        table: {
+          head: ["Situation", "Délai pour contester l'autorisation"],
+          rows: [
+            ["Panneau affiché correctement", "1 mois devant le maire ou le préfet, 2 mois devant le juge administratif, à partir du 1er jour d'affichage"],
+            ["Pas d'affichage", "6 mois à partir de l'achèvement des travaux"],
+          ],
+        },
+        note: ["L'absence d'affichage ne rend pas le projet illégal, mais laisse le délai de recours ouvert plus longtemps (service-public F1988)."],
+      },
+      {
+        h2: "Prouver l'affichage",
+        p: ["En cas de litige, c'est au bénéficiaire de prouver la date de début de l'affichage, sa continuité pendant les travaux et la lisibilité du panneau. La preuve se fait par tous moyens : photos datées, témoignages de personnes sans lien avec vous, ou constat d'un commissaire de justice."],
+      },
+    ],
+    faq: [
+      { q: "Quand faut-il mettre le panneau de permis de construire ?", a: "Dès la notification de l'autorisation (ou dès qu'elle est acquise tacitement), et pendant toute la durée des travaux, au moins 2 mois sans interruption (service-public F1988)." },
+      { q: "Quelle taille doit faire le panneau ?", a: "Un rectangle d'au moins 80 cm de longueur et de largeur, lisible depuis la voie publique." },
+      { q: "Le panneau est-il obligatoire pour une déclaration préalable ?", a: "Oui : l'obligation d'affichage vise aussi la décision de non-opposition à une déclaration préalable (service-public F1988)." },
+    ],
+    sources: [
+      { label: "Service-public : affichage de l'autorisation d'urbanisme (F1988)", url: SP("F1988") },
+    ],
+    related: ["declaration-prealable-travaux", "refus-declaration-prealable", "daact-declaration-achevement-travaux", "permis-de-construire-maison"],
+    updated: "2026-12-03",
+  },
+  {
+    slug: "taxe-amenagement-calcul",
+    title: "Taxe d'aménagement : calcul, montant 2026, déclaration",
+    description: "Taxe d'aménagement 2026 : 892 € le m² (1 011 € en Île-de-France), abattement de 50 %, piscine, abri, panneaux au sol, déclaration sous 90 jours.",
+    h1: "Taxe d'aménagement : qui paie, combien et quand ?",
+    lead: "Une extension, un abri de jardin, une véranda ou une piscine autorisés par un permis ou une déclaration préalable peuvent déclencher la taxe d'aménagement. Voici comment elle se calcule et quand la déclarer, d'après service-public.",
+    works: "extension",
+    cta: { label: "Vérifier les règles de mon adresse", href: "/verifier/" },
+    sections: [
+      {
+        h2: "Quels travaux sont taxés ?",
+        list: [
+          "Construction, reconstruction ou agrandissement d'un bâtiment (maison, extension, garage clos).",
+          "Abri de jardin et véranda close et couverte : taxables.",
+          "Pergola, tonnelle, terrasse : non taxables, car ni closes ni couvertes.",
+          "Certaines installations : piscine, places de stationnement extérieures, panneaux photovoltaïques fixés au sol, éolienne.",
+          "Construction de 5 m² ou moins : exonérée.",
+        ],
+        note: ["Source : service-public F23263 (vérifié le 1er janvier 2026). La commune peut aussi exonérer les abris de jardin de 20 m² ou moins : renseignez-vous en mairie."],
+      },
+      {
+        h2: "La formule de calcul",
+        p: [
+          "Hors Île-de-France : surface taxable × valeur forfaitaire × taux communal (ou intercommunal), plus surface taxable × valeur forfaitaire × taux départemental. En Île-de-France s'ajoute une part régionale.",
+          "Exemple donné par service-public (hors Île-de-France) : 50 m² × 892 € × 3 % = 1 338 € pour la commune, plus 50 m² × 892 € × 2,5 % = 1 115 € pour le département, soit 2 453 €.",
+        ],
+        table: {
+          head: ["Élément", "Valeur 2026"],
+          rows: [
+            ["Valeur forfaitaire par m² (hors Île-de-France)", "892 €"],
+            ["Valeur forfaitaire par m² (Île-de-France)", "1 011 €"],
+            ["Abattement résidence principale", "50 % sur les 100 premiers m² (avec ses annexes)"],
+            ["Taux communal ou intercommunal", "de 1 % à 5 %, jusqu'à 20 % dans certains secteurs"],
+            ["Taux départemental", "2,5 % au maximum"],
+            ["Taux régional (Île-de-France)", "1 % au maximum"],
+          ],
+        },
+      },
+      {
+        h2: "Piscine, stationnement, panneaux solaires",
+        table: {
+          head: ["Installation", "Valeur forfaitaire 2026"],
+          rows: [
+            ["Piscine", "251 € par m²"],
+            ["Panneaux photovoltaïques fixés au sol", "10 € par m² de panneau (les panneaux thermiques ne sont pas taxés)"],
+            ["Place de stationnement extérieure", "de 2 928 € à 5 857 € par emplacement, selon la collectivité"],
+          ],
+        },
+        note: ["Ces valeurs sont multipliées par les taux de la commune et du département. Les panneaux posés sur le toit ne créent pas de surface taxable."],
+      },
+      {
+        h2: "Déclarer et payer",
+        list: [
+          "Déclaration dans les 90 jours suivant l'achèvement des travaux, sur impots.gouv.fr (espace sécurisé, « Gérer mes biens immobiliers »), pour les projets de moins de 3 000 m² de surface de plancher autorisés depuis le 21 février 2026 (5 000 m² pour les autorisations antérieures, déposées depuis le 1er septembre 2022).",
+          "Moins de 1 500 € : une seule demande de paiement, à partir de 90 jours après l'achèvement.",
+          "Plus de 1 500 € : deux parts égales, la seconde 6 mois après la première.",
+          "Pour estimer le montant : simulateur officiel des taxes d'urbanisme sur impots.gouv.fr.",
+        ],
+        note: ["Source : service-public F23263. Les règles d'Île-de-France et des grands projets diffèrent : consultez la fiche officielle."],
+      },
+    ],
+    faq: [
+      { q: "Un abri de jardin est-il soumis à la taxe d'aménagement ?", a: "Oui s'il fait plus de 5 m², car il est clos et couvert ; certaines communes exonèrent les abris de 20 m² ou moins (service-public F23263)." },
+      { q: "Une pergola ou une terrasse est-elle taxée ?", a: "Non : ni close ni couverte, elle ne crée pas de surface taxable (service-public F23263)." },
+      { q: "Quand déclarer la taxe d'aménagement ?", a: "Dans les 90 jours suivant l'achèvement des travaux, sur impots.gouv.fr, rubrique « Gérer mes biens immobiliers », pour la plupart des projets de particuliers." },
+    ],
+    sources: [
+      { label: "Service-public : taxe d'aménagement (F23263)", url: SP("F23263") },
+      { label: "impots.gouv.fr : simulateur des taxes d'urbanisme", url: "https://www.impots.gouv.fr/simulateur-des-taxes-urbanisme" },
+    ],
+    related: ["permis-de-construire-extension-garage-veranda", "abri-de-jardin-declaration-prealable", "declaration-prealable-piscine", "permis-de-construire-maison"],
+    updated: "2026-12-03",
+  },
 ];
 
 export const guideBySlug = (slug: string) => GUIDES.find((g) => g.slug === slug);
@@ -1178,7 +1317,7 @@ export const CLUSTERS: GuideCluster[] = [
     id: "declaration-prealable",
     label: "Déclaration préalable",
     pillar: "declaration-prealable-travaux",
-    slugs: ["declaration-prealable-travaux", "pieces-declaration-prealable-dp1-dp8", "cerfa-16702-declaration-prealable", "delai-instruction-declaration-prealable", "refus-declaration-prealable", "travaux-abords-monument-historique-abf", "daact-declaration-achevement-travaux"],
+    slugs: ["declaration-prealable-travaux", "pieces-declaration-prealable-dp1-dp8", "cerfa-16702-declaration-prealable", "delai-instruction-declaration-prealable", "refus-declaration-prealable", "travaux-abords-monument-historique-abf", "panneau-affichage-permis-declaration-prealable", "daact-declaration-achevement-travaux"],
   },
   {
     id: "solaire",
@@ -1196,7 +1335,7 @@ export const CLUSTERS: GuideCluster[] = [
     id: "construire",
     label: "Agrandir et construire",
     pillar: "permis-de-construire-maison",
-    slugs: ["permis-de-construire-maison", "cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "abri-de-jardin-declaration-prealable", "pergola-carport-declaration-prealable", "declaration-prealable-piscine", "cloture-declaration-prealable"],
+    slugs: ["permis-de-construire-maison", "cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "abri-de-jardin-declaration-prealable", "pergola-carport-declaration-prealable", "declaration-prealable-piscine", "cloture-declaration-prealable", "taxe-amenagement-calcul"],
   },
 ];
 export const clusterOf = (slug: string) => CLUSTERS.find((c) => c.slugs.includes(slug));

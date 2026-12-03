@@ -2,6 +2,17 @@
 
 Chaque session : date, actions, pages, tests, déploiement, mesures, hypothèses, prochaines actions. Le plus récent en haut.
 
+## Session 6 : 03/12/2026 (indexation, villes, guides de fin de chantier)
+**Audit différentiel** : crawl 42 pages en 200, 0 orpheline, 0 lien cassé ; seul title > 65 car. : `/verifier/` (accepté). Audience 29/11-02/12 (Supabase) : 12 pages vues, dont 1 depuis facebook.com (mobile, 30/11), 0 depuis un moteur de recherche, 0 vérification, 0 dossier. Search Console : non disponible. Lighthouse : non refait (pages modifiées construites sur les mêmes gabarits).
+
+**Actions**
+- SEO local : 10 nouvelles pages ville (Rennes, Reims, Toulon, Saint-Étienne, Le Havre, Grenoble, Dijon, Angers, Nîmes, Aix-en-Provence), données officielles relevées le 03/12 (Annuaire de l'administration, Géoportail de l'Urbanisme) ; les 10 premières villes rafraîchies (ex. PLUi de Lyon du 27/11/2026). Pages moins répétitives : explication du PLUi sourcée (code de l'urbanisme, art. L153-1), lien entre villes couvertes par le même PLUi (Marseille, Aix-en-Provence), bloc « autres villes » (maillage entre les 20 pages). Title court pour les noms longs (≤ 60 car.).
+- 2 nouveaux guides sourcés : « Panneau d'affichage du permis ou de la DP » (service-public F1988, vérifié le 25/02/2026) et « Taxe d'aménagement : calcul, montant 2026, déclaration » (F23263, vérifié le 01/01/2026 ; valeurs 892 € / 1 011 €, piscine 251 €, panneaux au sol 10 €, déclaration sous 90 jours ; règles d'Île-de-France non détaillées faute de texte vérifié). Liens réciproques depuis 8 guides et les pages ville. llms.txt : 25 guides.
+- Indexation : clé IndexNow publiée (`public/<clé>.txt`) et script `scripts/indexnow.py` (Bing, Yandex…) ; **envoi non fait** : les serveurs IndexNow sont bloqués depuis la session cloud, à lancer depuis un autre poste (`python3 -I scripts/indexnow.py`).
+
+**Tests** : tsc, eslint, 124 unitaires, 34 E2E (build sans cloud). **Déploiement** : en ligne et vérifié ; crawl 54 pages 200, 0 orpheline ; sitemap 52 URL.
+**Prochaine session** : envoyer IndexNow, soumettre le sitemap dans Search Console et lire les premières données ; URL des comptes sociaux (B17) ; vidéo PAC (B16) ; checklist PDF (B06).
+
 ## Session 5 : 30/11/2026 (réseaux sociaux, porte d'entrée)
 **Contexte** : l'utilisateur signale une audience qui démarre sur Facebook et TikTok, et une chaîne YouTube à venir. Audience site 27-28/11 : 0 page vue (mesure vérifiée fonctionnelle par une visite test supprimée). Search Console : non disponible. Les URL des comptes sociaux n'ont pas été fournies ; une recherche web n'a trouvé aucune page publique Permizy.
 

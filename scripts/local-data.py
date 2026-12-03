@@ -10,6 +10,10 @@ CITIES = [
     ("toulouse", "Toulouse", "31555"), ("nice", "Nice", "06088"), ("nantes", "Nantes", "44109"),
     ("montpellier", "Montpellier", "34172"), ("strasbourg", "Strasbourg", "67482"),
     ("bordeaux", "Bordeaux", "33063"), ("lille", "Lille", "59350"),
+    ("rennes", "Rennes", "35238"), ("reims", "Reims", "51454"), ("toulon", "Toulon", "83137"),
+    ("saint-etienne", "Saint-Étienne", "42218"), ("le-havre", "Le Havre", "76351"), ("grenoble", "Grenoble", "38185"),
+    ("dijon", "Dijon", "21231"), ("angers", "Angers", "49007"), ("nimes", "Nîmes", "30189"),
+    ("aix-en-provence", "Aix-en-Provence", "13001"),
 ]
 
 def get(url, tries=8):

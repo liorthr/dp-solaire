@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, ExternalLink } from "lucide-react";
-import { CITIES, cityBySlug, docLabel, LOCAL_FETCHED_AT } from "@/data/seo/local";
+import { CITIES, cityBySlug, cityTitle, docLabel, LOCAL_FETCHED_AT } from "@/data/seo/local";
 import { breadcrumbLd, faqLd } from "@/lib/seo/site";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteFooter, SiteHeader } from "@/components/seo/SiteChrome";
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = cityBySlug((await params).ville);
   if (!c) return {};
   const url = `/declaration-prealable/${c.slug}/`;
-  const title = `Déclaration préalable à ${c.name} : mairie, PLU, dossier`;
+  const title = cityTitle(c.name);
   const description = `Déclaration préalable ou permis de construire à ${c.name} : mairie, ${c.plu.type ?? "document d'urbanisme"} en vigueur, secteurs protégés. Dossier complet dès 49 €.`;
   return { title: title.length + " | Permizy".length > 65 ? { absolute: title } : title, description, alternates: { canonical: url }, openGraph: { url, title, description, locale: "fr_FR", siteName: "Permizy", images: [{ url: "/og.png", width: 1200, height: 630 }] } };
 }
@@ -30,6 +30,9 @@ export default async function CityPage({ params }: Props) {
   const m = c.mairie;
   const p = c.plu;
   const paris = c.insee === "75056";
+  // villes couvertes par le même PLUi (ex. Marseille et Aix-en-Provence) et autres villes, pour le maillage
+  const samePlu = p.title ? CITIES.filter((o) => o.slug !== c.slug && o.plu.title === p.title) : [];
+  const others = CITIES.filter((o) => o.slug !== c.slug && !samePlu.includes(o));
   const faq = [
     {
       q: `Où déposer une déclaration préalable à ${c.name} ?`,
@@ -105,6 +108,12 @@ export default async function CityPage({ params }: Props) {
               Une partie de {c.name} est couverte par un <b>plan de sauvegarde et de mise en valeur</b> (site patrimonial remarquable). Dans ce périmètre, l&apos;architecte des Bâtiments de France est consulté et le délai d&apos;instruction d&apos;une déclaration préalable passe à 2 mois. <Link href="/travaux-abords-monument-historique-abf/" className="underline">Voir notre guide ABF</Link>.
             </p>
           )}
+          {p.type === "PLUi" && (
+            <p className="mt-4 text-sm">
+              Un PLUi (plan local d&apos;urbanisme intercommunal) couvre l&apos;intégralité du territoire de l&apos;intercommunalité compétente (code de l&apos;urbanisme, article L153-1) : les règles d&apos;une même zone s&apos;appliquent dans toutes ses communes.
+              {samePlu.length > 0 && <> Ce document couvre aussi {samePlu.map((o, i) => <span key={o.slug}>{i > 0 && ", "}<Link href={`/declaration-prealable/${o.slug}/`} className="underline">{o.name}</Link></span>)}.</>}
+            </p>
+          )}
           <p className="mt-4 text-sm text-muted">Permizy interroge ces sources pour votre adresse exacte : zone du PLU, abords de monuments historiques, servitudes, risques.</p>
         </section>
 
@@ -118,6 +127,8 @@ export default async function CityPage({ params }: Props) {
               ["/declaration-prealable-isolation-exterieure/", "Isolation par l'extérieur"],
               ["/permis-de-construire-extension-garage-veranda/", "Extension, garage, véranda"],
               ["/declaration-prealable-piscine/", "Piscine"],
+              ["/panneau-affichage-permis-declaration-prealable/", "Afficher l'autorisation sur le terrain"],
+              ["/taxe-amenagement-calcul/", "Taxe d'aménagement"],
             ].map(([href, label]) => (
               <li key={href}><Link href={href} className="block rounded-2xl border border-line bg-white p-4 font-semibold hover:shadow">{label}</Link></li>
             ))}
@@ -140,6 +151,15 @@ export default async function CityPage({ params }: Props) {
               <p className="mt-2 text-sm">{f.a}</p>
             </details>
           ))}
+        </section>
+
+        <section className="mt-10" data-testid="city-others">
+          <h2 className="text-2xl font-bold">Déclaration préalable dans d&apos;autres villes</h2>
+          <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+            {others.map((o) => (
+              <li key={o.slug}><Link href={`/declaration-prealable/${o.slug}/`} className="inline-block rounded-full border border-line bg-white px-3 py-1.5 hover:shadow">{o.name}</Link></li>
+            ))}
+          </ul>
         </section>
 
         <nav className="mt-10 text-sm" aria-label="Autres villes">
