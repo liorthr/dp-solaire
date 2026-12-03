@@ -7,6 +7,8 @@ Règle : uniquement des chiffres mesurés, avec date et source. « non disponibl
 |---|---|---|---|---|---|
 | — | non disponible | non disponible | non disponible | non disponible | données non reliées à la session |
 
+**Sitemap (Search Console, relevé fourni par l'utilisateur le 03/12/2026)** : envoyé le 20/11/2026, dernière lecture le 30/11/2026, état « Opération effectuée », 39 pages et 1 vidéo découvertes (le sitemap en ligne compte 52 URL depuis le 03/12).
+
 ## Conversions organiques
 | Période | Vérifications lancées | Dossiers créés | Paiements | Source |
 |---|---|---|---|---|
