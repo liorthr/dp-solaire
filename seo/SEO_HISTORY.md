@@ -2,6 +2,12 @@
 
 Chaque session : date, actions, pages, tests, déploiement, mesures, hypothèses, prochaines actions. Le plus récent en haut.
 
+## 08/12/2026 : vidéos YouTube dans les guides
+- Chaîne https://www.youtube.com/@Permizy (14 Shorts publiés du 01 au 08/12, ≈ 4 400 vues au total d'après le flux RSS le 08/12). Les 5 plus vues sont intégrées au guide du même sujet : fenêtre et vues sur le voisin (1 150 vues), DP/PC/CU (979), architecte et extension (843), hangar agricole solaire (443), maison neuve (328).
+- Lecteur en façade (aucune requête à YouTube avant le clic, puis youtube-nocookie), VideoObject (embedUrl, thumbnailUrl), 5 entrées vidéo dans le sitemap, lien de la chaîne dans `SOCIAL` (sameAs, pied de page, « Suivez Permizy »), paragraphe « Vidéos YouTube » dans les mentions légales.
+- Tests : tsc, eslint, 125 unitaires, 34 E2E. Déploiement vérifié en ligne (5 pages, sitemap).
+- Suite : Short « panneau blanc » (189 vues) → guide panneau d'affichage ; ajouter permizy.com/guide correspondant dans la description de chaque vidéo YouTube (lien retour) ; transcriptions des vidéos à fournir.
+
 ## Session 6 : 03/12/2026 (indexation, villes, guides de fin de chantier)
 **Audit différentiel** : crawl 42 pages en 200, 0 orpheline, 0 lien cassé ; seul title > 65 car. : `/verifier/` (accepté). Audience 29/11-02/12 (Supabase) : 12 pages vues, dont 1 depuis facebook.com (mobile, 30/11), 0 depuis un moteur de recherche, 0 vérification, 0 dossier. Search Console : non disponible. Lighthouse : non refait (pages modifiées construites sur les mêmes gabarits).
 
