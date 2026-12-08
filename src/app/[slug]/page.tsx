@@ -12,6 +12,8 @@ import { GuideVideo } from "@/components/seo/GuideVideo";
 import { GuideQuickCheck } from "@/components/seo/GuideQuickCheck";
 import { ShareLinks } from "@/components/seo/ShareLinks";
 import { videoForGuide } from "@/data/seo/videos";
+import { youtubeForGuide } from "@/data/seo/youtube";
+import { YouTubeEmbed } from "@/components/seo/YouTubeEmbed";
 import { CITIES } from "@/data/seo/local";
 
 export const dynamicParams = false;
@@ -85,6 +87,7 @@ export default async function GuidePage({ params }: Props) {
           </header>
 
           {videoForGuide(g.slug) && <GuideVideo v={videoForGuide(g.slug)!} />}
+          {youtubeForGuide(g.slug).map((y) => <YouTubeEmbed key={y.id} v={y} />)}
 
           {g.sections.map((s) => (
             <section key={s.h2} className="mt-10">

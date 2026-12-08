@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { YOUTUBE } from "@/data/seo/youtube";
 import { LEGAL } from "@/lib/legal";
 import { SiteFooter, SiteHeader } from "@/components/seo/SiteChrome";
 
@@ -53,6 +54,12 @@ export default function MentionsLegales() {
           <h2 className="text-xl font-bold">Mesure d&apos;audience sans cookie</h2>
           <p className="mt-2">Permizy compte les pages vues et les grandes étapes du parcours (vérification lancée, dossier créé, paiement) sans cookie, sans identifiant et sans enregistrer votre adresse IP, votre adresse postale ni les paramètres des URL. Ces statistiques sont anonymes et ne permettent pas de vous suivre d&apos;une visite à l&apos;autre. Si votre navigateur envoie le signal « Do Not Track » ou « Global Privacy Control », aucune mesure n&apos;est faite.</p>
         </section>
+        {YOUTUBE.length > 0 && (
+          <section id="videos">
+            <h2 className="text-xl font-bold">Vidéos YouTube</h2>
+            <p className="mt-2">Certains guides présentent des vidéos de la chaîne YouTube de Permizy. Rien n&apos;est chargé depuis YouTube tant que vous ne cliquez pas sur la vidéo ; après ce clic, le lecteur est fourni par Google (YouTube, mode « confidentialité renforcée »), selon ses propres règles de confidentialité.</p>
+          </section>
+        )}
       </main>
       <SiteFooter />
     </div>
