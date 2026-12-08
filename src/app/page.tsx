@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { GreenStamp } from "@/components/Logo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteFooter, SiteHeader } from "@/components/seo/SiteChrome";
 import { faqLd, organizationLd, serviceLd, websiteLd } from "@/lib/seo/site";
@@ -35,8 +34,8 @@ const SOON = [
 
 function HouseArt() {
   return (
-    <div className="relative mx-auto h-[420px] w-full max-w-[520px] sm:h-[540px]" aria-hidden>
-      <div className="absolute inset-x-4 bottom-0 top-10 overflow-hidden rounded-[40px] bg-sky">
+    <div className="relative mx-auto h-[420px] w-full max-w-[520px] sm:h-[540px]">
+      <div className="absolute inset-x-4 bottom-0 top-10 overflow-hidden rounded-[40px] bg-sky" aria-hidden>
         <svg viewBox="0 0 520 520" className="h-full w-full" preserveAspectRatio="xMidYMax slice">
           <circle cx="410" cy="110" r="46" fill="#ffb84d" />
           <rect x="0" y="400" width="520" height="120" fill="#9fd3a8" />
@@ -52,7 +51,16 @@ function HouseArt() {
           <rect x="54" y="380" width="12" height="30" fill="#7a5537" />
         </svg>
       </div>
-      <GreenStamp className="absolute right-0 top-0 h-40 w-40 text-[15px] sm:h-52 sm:w-52 sm:text-[19px]" />
+      <img
+        src="/equipe-permizy-320.webp"
+        srcSet="/equipe-permizy-320.webp 320w, /equipe-permizy-640.webp 640w"
+        sizes="(min-width: 640px) 240px, 176px"
+        width={320}
+        height={320}
+        alt="L'équipe Permizy dans ses bureaux"
+        fetchPriority="high"
+        className="absolute right-0 top-0 h-44 w-44 rounded-[28px] border-4 border-white object-cover shadow-xl sm:h-60 sm:w-60"
+      />
       <div className="absolute left-0 top-[52%] flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-sm shadow-xl">
         <span className="grid h-9 w-9 place-items-center rounded-xl bg-mint font-extrabold text-brand-600">1</span>
         <span>
