@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GreenStamp } from "@/components/Logo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteFooter, SiteHeader } from "@/components/seo/SiteChrome";
 import { faqLd, organizationLd, serviceLd, websiteLd } from "@/lib/seo/site";
@@ -35,33 +36,20 @@ const SOON = [
 function HouseArt() {
   return (
     <div className="relative mx-auto h-[420px] w-full max-w-[520px] sm:h-[540px]">
-      <div className="absolute inset-x-4 bottom-0 top-10 overflow-hidden rounded-[40px] bg-sky" aria-hidden>
-        <svg viewBox="0 0 520 520" className="h-full w-full" preserveAspectRatio="xMidYMax slice">
-          <circle cx="410" cy="110" r="46" fill="#ffb84d" />
-          <rect x="0" y="400" width="520" height="120" fill="#9fd3a8" />
-          <path d="M90 250 L260 120 L430 250 Z" fill="#c75b3f" />
-          <path d="M165 192 L260 120 L355 192 L330 211 L260 158 L190 211 Z" fill="#203040" opacity=".9" />
-          <rect x="120" y="250" width="280" height="160" fill="#fbf6ee" />
-          <rect x="160" y="290" width="54" height="54" rx="4" fill="#9fc3e6" stroke="#1f6b4a" strokeWidth="6" />
-          <rect x="306" y="290" width="54" height="54" rx="4" fill="#9fc3e6" stroke="#1f6b4a" strokeWidth="6" />
-          <rect x="236" y="320" width="48" height="90" rx="4" fill="#1f6b4a" />
-          <rect x="414" y="350" width="46" height="38" rx="6" fill="#fff" stroke="#13231c" strokeWidth="3" />
-          <circle cx="431" cy="369" r="11" fill="none" stroke="#13231c" strokeWidth="3" />
-          <circle cx="60" cy="350" r="44" fill="#2f8f63" />
-          <rect x="54" y="380" width="12" height="30" fill="#7a5537" />
-        </svg>
+      <div className="absolute inset-x-4 bottom-0 top-10 overflow-hidden rounded-[40px] bg-sky">
+        <img
+          src="/equipe-permizy-640.webp"
+          srcSet="/equipe-permizy-640.webp 640w, /equipe-permizy-1000.webp 1000w"
+          sizes="(min-width: 640px) 488px, 92vw"
+          width={640}
+          height={640}
+          alt="L'équipe Permizy dans ses bureaux"
+          fetchPriority="high"
+          className="h-full w-full object-cover object-[50%_35%]"
+        />
       </div>
-      <img
-        src="/equipe-permizy-320.webp"
-        srcSet="/equipe-permizy-320.webp 320w, /equipe-permizy-640.webp 640w"
-        sizes="(min-width: 640px) 240px, 176px"
-        width={320}
-        height={320}
-        alt="L'équipe Permizy dans ses bureaux"
-        fetchPriority="high"
-        className="absolute right-0 top-0 h-44 w-44 rounded-[28px] border-4 border-white object-cover shadow-xl sm:h-60 sm:w-60"
-      />
-      <div className="absolute left-0 top-[52%] flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-sm shadow-xl">
+      <GreenStamp className="absolute -right-1 top-0 h-28 w-28 text-[11px] sm:h-32 sm:w-32 sm:text-[12px]" />
+      <div className="absolute bottom-28 left-0 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-sm shadow-xl">
         <span className="grid h-9 w-9 place-items-center rounded-xl bg-mint font-extrabold text-brand-600">1</span>
         <span>
           <b className="block">Déclaration préalable</b>Délai de la mairie : 1 mois
