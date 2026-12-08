@@ -15,7 +15,7 @@ export const OFFERS = [
 export const SOCIAL: { label: "Facebook" | "TikTok" | "YouTube" | "Instagram"; url: string }[] = [
   // { label: "Facebook", url: "https://www.facebook.com/…" },
   // { label: "TikTok", url: "https://www.tiktok.com/@…" },
-  // { label: "YouTube", url: "https://www.youtube.com/@…" },
+  { label: "YouTube", url: "https://www.youtube.com/@Permizy" },
 ];
 
 export const organizationLd = {
