@@ -41,7 +41,8 @@ function Connexion() {
       .catch((e) => setError(e instanceof Error ? e.message : String(e)));
   }, [sp, router, target]);
 
-  const isDemo = (m: string) => Object.values(DEMO_ACCOUNTS).map((a) => a.email).includes(m.trim().toLowerCase());
+  // comptes de démonstration : uniquement sans serveur (développement, tests) ; jamais en production
+  const isDemo = (m: string) => !cloudEnabled && Object.values(DEMO_ACCOUNTS).map((a) => a.email).includes(m.trim().toLowerCase());
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -157,7 +158,7 @@ function Connexion() {
             )}
           </form>
         </Card>
-        <Card className="bg-sun-soft">
+        {!cloudEnabled && <Card className="bg-sun-soft">
           <h2 className="font-semibold">Comptes de démonstration</h2>
           <ul className="mt-2 space-y-2 text-sm">
             <li>
@@ -175,7 +176,7 @@ function Connexion() {
           </ul>
           <p className="mt-3 text-xs text-stone-600">{cloudEnabled ? "Les comptes de démonstration restent dans ce navigateur, séparés des vrais comptes (qui sont sauvegardés en ligne)." : "Mode démo : comptes et dossiers sont stockés uniquement dans ce navigateur (aucun serveur)."} 8 dossiers de démonstration sont pré-créés (solaire, pompe à chaleur, isolation, menuiseries, fenêtres de toit, agrandissement en permis de construire).</p>
           <button className="mt-2 text-xs text-red-700 underline" onClick={() => { if (window.confirm("Effacer toutes les données de démo de ce navigateur ?")) { resetAll(); window.location.reload(); } }}>Réinitialiser la démo</button>
-        </Card>
+        </Card>}
       </div>
     </div>
   );

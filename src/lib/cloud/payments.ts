@@ -2,8 +2,7 @@
 // Paiement du dossier complet (Stripe Payment Links) ; le paiement est enregistré côté serveur par le webhook
 // (Edge Function stripe-webhook) : le navigateur ne fait que le lire.
 import type { Project } from "@/lib/types";
-import { currentSession } from "@/lib/store/db";
-import { cloudEnabled, isCloudSession, supabase } from "./supabase";
+import { cloudEnabled, supabase } from "./supabase";
 import { OPTION_PRICES, PRICES, type OptionKind, type PriceKind } from "./prices";
 import { track } from "@/lib/analytics";
 export { OPTION_PRICES, PRICES, type OptionKind, type PriceKind };
@@ -18,8 +17,8 @@ export const offersRacOption = (p: Project, kind: PriceKind) => (p.works ?? "pv"
 export const priceKindOf = (p: Project, regime: string): PriceKind => (p.agri ? "AGRI" : regime === "PC" ? "PC" : "DP");
 export const PENDING_KEY = "permizy:paiement";
 
-/** paiement exigé : comptes en ligne uniquement (la démo locale reste libre) */
-export const paymentRequired = () => cloudEnabled && Boolean(LINKS.DP) && isCloudSession(currentSession());
+/** paiement exigé dès que le paiement est configuré, quel que soit le compte (la démo locale n'existe que sans serveur) */
+export const paymentRequired = () => cloudEnabled && Boolean(LINKS.DP);
 
 /** paiements d'un dossier : dossier payé (DP, PC, AGRI) et options achetées (avec le dossier ou après) */
 export async function paymentStatus(projectId: string): Promise<{ paid: boolean; options: OptionKind[] }> {
