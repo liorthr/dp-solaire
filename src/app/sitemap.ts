@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/verifier/`, lastModified: today, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/tarifs/`, lastModified: today, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/guides/`, lastModified: today, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE}/videos/`, lastModified: today, changeFrequency: "weekly", priority: 0.6 },
     ...GUIDES.map((g) => {
       const v = videoForGuide(g.slug);
       const videos = [

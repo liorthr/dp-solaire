@@ -57,6 +57,7 @@ export function SiteFooter() {
               <li><Link href="/verifier/" prefetch={false} className="text-muted hover:text-ink hover:underline">Vérification gratuite</Link></li>
               <li><Link href="/tarifs/" className="text-muted hover:text-ink hover:underline">Tarifs : dès 49 €</Link></li>
               <li><Link href="/guides/" className="text-muted hover:text-ink hover:underline">Tous les guides</Link></li>
+              <li><Link href="/videos/" className="text-muted hover:text-ink hover:underline">Vidéos</Link></li>
               {SOCIAL.map((x) => (
                 <li key={x.url}><a href={x.url} rel="me noopener" target="_blank" className="text-muted hover:text-ink hover:underline">{x.label}</a></li>
               ))}

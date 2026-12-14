@@ -127,7 +127,7 @@ export const GUIDES: Guide[] = [
       { q: "Combien coûte une déclaration préalable ?", a: "Le dépôt en mairie est gratuit. Si vous faites préparer le dossier par Permizy, le dossier complet coûte 49 € TTC, payé une fois au téléchargement." },
     ],
     sources: [{ label: "Service-public : déclaration préalable de travaux (F17578)", url: SP("F17578") }, { label: "Notice officielle du cerfa 16702 (n° 51434)", url: NOTICE }, { label: "Service-public : cerfa 16702 (R2028)", url: SP("R2028") }, { label: "Service-public : agrandissement (F36777)", url: SP("F36777") }],
-    related: ["pieces-declaration-prealable-dp1-dp8", "cerfa-16702-declaration-prealable", "delai-instruction-declaration-prealable", "refus-declaration-prealable", "declaration-prealable-panneaux-solaires", "permis-de-construire-maison"],
+    related: ["pieces-declaration-prealable-dp1-dp8", "cerfa-16702-declaration-prealable", "delai-instruction-declaration-prealable", "refus-declaration-prealable", "declaration-prealable-panneaux-solaires", "permis-de-construire-maison", "certificat-urbanisme"],
     updated: "2026-11-20",
   },
   {
@@ -731,7 +731,7 @@ export const GUIDES: Guide[] = [
       { q: "Combien coûte le dossier avec Permizy ?", a: "149 € TTC pour un permis de construire, payés une fois au téléchargement du dossier complet." },
     ],
     sources: [{ label: "Service-public : permis de construire (F1986)", url: SP("F1986") }, { label: "Service-public : agrandissement (F36777)", url: SP("F36777") }, { label: "Notice officielle du cerfa 16702 (n° 51434)", url: NOTICE }],
-    related: ["cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux", "panneaux-solaires-agricoles-hangar", "tarifs", "taxe-amenagement-calcul"],
+    related: ["cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "declaration-prealable-travaux", "panneaux-solaires-agricoles-hangar", "tarifs", "taxe-amenagement-calcul", "certificat-urbanisme"],
     updated: "2026-11-23",
   },
   {
@@ -1298,8 +1298,65 @@ export const GUIDES: Guide[] = [
       { label: "Service-public : taxe d'aménagement (F23263)", url: SP("F23263") },
       { label: "impots.gouv.fr : simulateur des taxes d'urbanisme", url: "https://www.impots.gouv.fr/simulateur-des-taxes-urbanisme" },
     ],
-    related: ["permis-de-construire-extension-garage-veranda", "abri-de-jardin-declaration-prealable", "declaration-prealable-piscine", "permis-de-construire-maison"],
+    related: ["permis-de-construire-extension-garage-veranda", "abri-de-jardin-declaration-prealable", "declaration-prealable-piscine", "permis-de-construire-maison", "certificat-urbanisme"],
     updated: "2026-12-03",
+  },
+  {
+    slug: "certificat-urbanisme",
+    title: "Certificat d'urbanisme : demande, délai, durée de validité",
+    description: "Certificat d'urbanisme d'information ou opérationnel : gratuit, réponse en 1 ou 2 mois, valable 18 mois, prolongeable 1 an. Ce n'est pas une autorisation.",
+    h1: "Certificat d'urbanisme : à quoi il sert et comment l'obtenir",
+    lead: "Avant d'acheter un terrain ou de lancer un projet, le certificat d'urbanisme vous dit quelles règles s'appliquent et, si vous le demandez, si votre opération est réalisable. Il est gratuit, mais ce n'est pas une autorisation : pour construire, il faudra ensuite une déclaration préalable ou un permis.",
+    works: "extension",
+    cta: { label: "Vérifier les règles de mon adresse", href: "/verifier/" },
+    sections: [
+      {
+        h2: "Deux types de certificat",
+        table: {
+          head: ["Type", "Pour qui", "Ce qu'il indique", "Délai de la mairie"],
+          rows: [
+            ["Certificat d'information", "Vous n'avez pas encore de projet précis", "Règles d'urbanisme du terrain, servitudes, droit de préemption, taxes et contributions, sites et sols pollués", "1 mois"],
+            ["Certificat opérationnel", "Vous avez un projet", "En plus : si l'opération est réalisable (implantation approximative, destination, équipements publics existants ou prévus)", "2 mois"],
+          ],
+        },
+        note: ["Source : service-public F1633 (vérifié le 2 juillet 2025). Le certificat d'urbanisme n'est pas une autorisation d'urbanisme et n'est pas obligatoire ; il est recommandé avant d'acheter un terrain ou de construire."],
+      },
+      {
+        h2: "Faire la demande",
+        list: [
+          "Qui : le propriétaire ou toute personne intéressée (futur acheteur, notaire, constructeur…). La mairie n'en informe pas le propriétaire.",
+          "Formulaire : « Demande de certificat d'urbanisme » (service-public R1970), avec un plan de situation ; pour le certificat opérationnel, une note décrivant l'opération et, s'il y a des bâtiments, un plan du terrain.",
+          "Exemplaires : 2 pour un certificat d'information, 4 pour un certificat opérationnel (un de plus aux abords d'un monument historique, deux de plus en cœur de parc national).",
+          "Dépôt : en ligne si la commune a un téléservice, sinon en mairie ou par lettre recommandée avec avis de réception (à Paris, au BASU).",
+          "Coût : gratuit.",
+        ],
+      },
+      {
+        h2: "Sans réponse de la mairie",
+        p: ["Passé le délai d'un ou deux mois, vous obtenez un certificat tacite. Il garantit seulement trois choses : les règles d'urbanisme applicables, les limitations administratives au droit de propriété et la liste des taxes et contributions. La mairie doit tout de même répondre par écrit, même en retard."],
+      },
+      {
+        h2: "18 mois de stabilité, prolongeables",
+        list: [
+          "Le certificat est valable 18 mois à compter de sa délivrance.",
+          "Une déclaration préalable ou un permis déposé pendant ces 18 mois est examiné selon les règles en vigueur à la date du certificat, et le taux des taxes ne peut pas augmenter.",
+          "Prolongation d'1 an possible si les règles, les servitudes et les taxes n'ont pas changé : demande sur papier libre, en 2 exemplaires, avec le certificat joint, au moins 2 mois avant la fin de validité.",
+          "Sans réponse écrite dans les 2 mois suivant la réception de la demande, la prolongation est acquise.",
+        ],
+        note: ["Source : service-public F1633 ; code de l'urbanisme, articles L410-1 et R*410-1 et suivants."],
+      },
+    ],
+    faq: [
+      { q: "Le certificat d'urbanisme vaut-il autorisation de construire ?", a: "Non. Il renseigne sur les règles du terrain ou sur la faisabilité d'un projet ; les travaux demandent ensuite une déclaration préalable ou un permis de construire (service-public F1633)." },
+      { q: "Combien de temps est valable un certificat d'urbanisme ?", a: "18 mois à compter de sa délivrance, prolongeable d'1 an si les règles, servitudes et taxes n'ont pas changé, sur demande au moins 2 mois avant la fin de validité." },
+      { q: "Combien coûte un certificat d'urbanisme ?", a: "Rien : la demande est gratuite, qu'il s'agisse d'un certificat d'information ou opérationnel." },
+    ],
+    sources: [
+      { label: "Service-public : certificat d'urbanisme (F1633)", url: SP("F1633") },
+      { label: "Service-public : demande de certificat d'urbanisme (R1970)", url: SP("R1970") },
+    ],
+    related: ["permis-de-construire-maison", "declaration-prealable-travaux", "taxe-amenagement-calcul", "travaux-abords-monument-historique-abf"],
+    updated: "2026-12-14",
   },
 ];
 
@@ -1335,7 +1392,7 @@ export const CLUSTERS: GuideCluster[] = [
     id: "construire",
     label: "Agrandir et construire",
     pillar: "permis-de-construire-maison",
-    slugs: ["permis-de-construire-maison", "cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "abri-de-jardin-declaration-prealable", "pergola-carport-declaration-prealable", "declaration-prealable-piscine", "cloture-declaration-prealable", "taxe-amenagement-calcul"],
+    slugs: ["permis-de-construire-maison", "cerfa-permis-de-construire", "permis-de-construire-extension-garage-veranda", "abri-de-jardin-declaration-prealable", "pergola-carport-declaration-prealable", "declaration-prealable-piscine", "cloture-declaration-prealable", "taxe-amenagement-calcul", "certificat-urbanisme"],
   },
 ];
 export const clusterOf = (slug: string) => CLUSTERS.find((c) => c.slugs.includes(slug));
