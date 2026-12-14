@@ -16,6 +16,7 @@ Règle : uniquement des chiffres mesurés, avec date et source. « non disponibl
 | 20 au 23/11/2026 | 0 (34 pages vues, accès direct sauf 1 tiktok.com) | 0 | 0 | Supabase `analytics_events` |
 | 24 au 30/11/2026 | 1 verdict (26/11, 12 pages vues ce jour ; 0 les 27 et 28/11) | 1 (probable test) | 0 | Supabase `analytics_events` |
 | 29/11 au 02/12/2026 | 0 (12 pages vues : 11 accès direct, 1 facebook.com ; 0 moteur de recherche) | 0 | 0 | Supabase `analytics_events` |
+| 03 au 14/12/2026 | 3 verdicts, 1 préparation (facebook.com, 04/12) ; 56 pages vues dont 12 facebook.com et 1 google.com ; 1 lead maison neuve (09/12) | 0 | 0 | Supabase `analytics_events` |
 
 ## Lighthouse (mobile, site en ligne)
 | Date | Page | Perf. | Access. | Bonnes pratiques | SEO | LCP | TBT | CLS |
@@ -32,3 +33,4 @@ Règle : uniquement des chiffres mesurés, avec date et source. « non disponibl
 | 23/11/2026 | 23 | 21 | 0 | 0 | 1 (/verifier/, 67 car., accepté) |
 | 24/11/2026 | 41 | 39 | 0 | 0 | 1 (/verifier/, accepté ; 3 pages ville corrigées) |
 | 03/12/2026 | 54 | 52 | 0 | 0 | 1 (/verifier/, accepté) |
+| 14/12/2026 | 54 | 52 | 0 | 0 | 1 (/verifier/, accepté) ; avant déploiement de /videos/ et du guide CU |

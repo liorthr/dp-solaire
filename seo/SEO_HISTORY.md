@@ -2,6 +2,18 @@
 
 Chaque session : date, actions, pages, tests, déploiement, mesures, hypothèses, prochaines actions. Le plus récent en haut.
 
+## Session 7 : 14/12/2026 (vidéos YouTube, certificat d'urbanisme)
+**Audit différentiel** : crawl 54 pages en 200, 0 orpheline ; seul title > 65 car. : `/verifier/` (accepté). Audience 03-14/12 (Supabase) : 56 pages vues, dont 12 depuis facebook.com (04/12, avec 3 verdicts et 1 préparation de dossier), 1 depuis google.com (08/12, première visite organique mesurée) ; 1 lead « maison neuve » (09/12) ; 1 partage. YouTube : 28 Shorts, la plus vue à 1 150 vues ; flux RSS des 15 dernières relu le 14/12. Search Console : non disponible.
+
+**Actions**
+- 13 Shorts récents intégrés au guide du même sujet (fenêtre de toit, hangar neuf, affichage en mairie, pièce DP1, zones du PLU, ITE et ABF, Enedis/Consuel, raccordement par puissance, PAC au sol, PAC en copropriété, prolongation du CU, véranda de 50 m², cerfa 16702*03) : 18 vidéos au total, 18 entrées vidéo dans le sitemap. Les Shorts antérieurs au 08/12 hors des 5 déjà intégrés ne sont pas repris (description non lisible : YouTube bloque la lecture automatisée).
+- Page `/videos/` : vidéos par thème, chacune avec un lien vers son guide (maillage interne) ; lien dans le pied de page et le sitemap.
+- Nouveau guide « Certificat d'urbanisme » (service-public F1633, vérifié le 02/07/2025) : deux types, délais 1 et 2 mois, certificat tacite, validité 18 mois, prolongation 1 an. Grappe « Agrandir et construire » ; liens depuis 3 guides. llms.txt : 26 guides.
+- Environnement : conteneur renouvelé ; `.env.production.local` reconstitué (clé Supabase vérifiée contre le site en ligne, liens Stripe Goodleft).
+
+**Tests** : tsc, eslint, 125 unitaires, 34 E2E (1 échec intermittent sur mobile, réussi à la relance). **Déploiement** : bloqué, connexion Hostinger à renouveler ; build prêt.
+**Prochaine session** : déployer et vérifier ; guide « travaux en copropriété » (2 Shorts sur le sujet) ; descriptions YouTube avec lien vers le guide ; Search Console.
+
 ## 08/12/2026 : vidéos YouTube dans les guides
 - Chaîne https://www.youtube.com/@Permizy (14 Shorts publiés du 01 au 08/12, ≈ 4 400 vues au total d'après le flux RSS le 08/12). Les 5 plus vues sont intégrées au guide du même sujet : fenêtre et vues sur le voisin (1 150 vues), DP/PC/CU (979), architecte et extension (843), hangar agricole solaire (443), maison neuve (328).
 - Lecteur en façade (aucune requête à YouTube avant le clic, puis youtube-nocookie), VideoObject (embedUrl, thumbnailUrl), 5 entrées vidéo dans le sitemap, lien de la chaîne dans `SOCIAL` (sameAs, pied de page, « Suivez Permizy »), paragraphe « Vidéos YouTube » dans les mentions légales.

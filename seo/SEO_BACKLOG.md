@@ -25,6 +25,8 @@ Score = (Impact SEO + Impact conversion + Confiance) − (Effort + Risque) ; cha
 | B18 | Vente des leads maison neuve : choisir le ou les architectes partenaires, contrat (rémunération, RGPD), procédure de transmission | 1 | 5 | 4 | 2 | 2 | 6 | à faire avec l'utilisateur |
 | B21 | IndexNow (Bing, Yandex) : clé publiée et script prêt ; envoyer après chaque déploiement | 3 | 1 | 4 | 1 | 1 | 6 | prêt 03/12 ; envoi bloqué depuis le cloud, à lancer depuis un poste |
 | B22 | Guides « après l'autorisation » : panneau d'affichage, taxe d'aménagement (F1988, F23263) | 3 | 2 | 4 | 2 | 1 | 6 | ✅ 03/12 ; suite possible : ouverture de chantier (DOC), modification du permis |
+| B23 | Intégrer chaque nouveau Short YouTube au guide du même sujet + page /videos/ | 3 | 2 | 4 | 1 | 1 | 7 | ✅ 14/12 : 18 vidéos ; à refaire à chaque session (flux RSS de la chaîne) |
+| B24 | Guide « travaux en copropriété » (assemblée générale + mairie), sources officielles | 3 | 2 | 4 | 2 | 1 | 6 | à faire |
 | B13 | Fichier `llms.txt` (description factuelle du service pour les assistants IA) | 2 | 1 | 2 | 1 | 1 | 3 | ✅ 23/11 (en ligne 24/11) |
 
 ## Fait
